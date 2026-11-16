@@ -1,30 +1,57 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Biniam Degaga | Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Biniam Degaga: data analyst and Medical Laboratory Scientist (ASCP) with an M.Sc. in Data Science.">
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width: 760px; margin: 0 auto; padding: 40px 20px; color: #1f2933; line-height: 1.55; background: #fff; }
+    h1 { margin-bottom: 4px; color: #1f3864; }
+    .tagline { margin-top: 0; color: #52606d; font-weight: bold; }
+    h2 { color: #1f3864; border-bottom: 1px solid #d9e2ec; padding-bottom: 4px; margin-top: 32px; }
+    .project { margin-bottom: 20px; }
+    .project h3 { margin: 0 0 4px; font-size: 1.05em; }
+    .tools { color: #52606d; font-size: 0.9em; margin: 0; }
+    a { color: #1f5fa8; }
+  </style>
 </head>
-<body style="font-family: Arial, sans-serif; padding: 40px;">
-  <h1>Biniam</h1>
-  <p>M.S. Data Science · Healthcare & Public Health Analytics</p>
+<body>
+  <h1>Biniam Degaga</h1>
+  <p class="tagline">Data Analyst · Medical Laboratory Scientist (ASCP) · M.Sc. Data Science</p>
 
   <h2>About</h2>
   <p>
-    Data science graduate with a background in healthcare and laboratory science,
-    interested in analytics, modeling, and public health informatics.
+    I build analytic datasets from clinical, laboratory, and public program data, validate them,
+    and analyze them with SQL, R, and Python. My background includes more than ten years in clinical
+    laboratories, an Epic Beaker LIS implementation, and co-authorship of a peer-reviewed clinical
+    validation study.
   </p>
 
   <h2>Projects</h2>
 
-  <p>
-  Selected academic and applied data analysis projects will be added here.
-</p>
+  <div class="project">
+    <h3><a href="https://github.com/Biniam-D/mn-health-care-payments-sql">Minnesota Health Care Programs Payment Analysis (CY2020–2024)</a></h3>
+    <p>A documented, rerunnable SQL workflow that builds an analytic file from five years of Minnesota DHS
+      Medical Assistance and MinnesotaCare payment data, checks completeness, reconciles county totals to
+      DHS statewide totals, and summarizes year-over-year payment growth.</p>
+    <p class="tools">SQL (PostgreSQL 16)</p>
+  </div>
 
-  <ul>
-    <li>Public Health Informatics Project (PHIFP-related)</li>
-  </ul>
+  <div class="project">
+    <h3><a href="https://github.com/Biniam-D/hcv-assay-evaluation-simulated">HCV Assay Evaluation (Simulated)</a></h3>
+    <p>A simulated diagnostic assay evaluation comparing an HCV core antigen assay to NAAT: sensitivity,
+      specificity, concordance, Cohen's kappa, and analysis of discordant results at low viral loads.</p>
+    <p class="tools">Python · pandas · scikit-learn · matplotlib</p>
+  </div>
+
+  <h2>Publication</h2>
+  <p>
+    Gunsolus IL, Prostko J, Pearce S, <strong>Degaga B</strong>, et al. Comparison of a hepatitis C core
+    antigen assay to nucleic acid amplification testing for detection of hepatitis C viremia in a US
+    population. <em>Microbiology Spectrum</em> 2024;12(11):e00975-24.
+    <a href="https://doi.org/10.1128/spectrum.00975-24">doi:10.1128/spectrum.00975-24</a>
+  </p>
 
   <h2>Links</h2>
   <ul>
@@ -32,4 +59,3 @@
   </ul>
 </body>
 </html>
-
